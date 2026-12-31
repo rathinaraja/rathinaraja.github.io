@@ -45,7 +45,25 @@ nav_order: 2
 <div class="research-projects">
 
   <div class="research-list">
-  <details class="research-card" id="research-project-1">
+  <details class="research-card" id="research-project-9">
+    <summary class="research-project-toggle"><span class="research-project-title">Automated Website Development</span><span class="research-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 10/2026 – Present</span><i class="fa-solid fa-chevron-down research-chevron" aria-hidden="true"></i></summary>
+    <div class="research-card-body">
+      <div class="research-meta"><div><span class="research-label"><i class="fa-solid fa-user-gear" aria-hidden="true"></i> Role</span><strong>—</strong></div><div><span class="research-label"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Funder</span><span>Independent Project</span></div></div>
+      <h3>Objectives</h3><p>Automate the creation, customization, preview, and deployment of personalized websites using LLM-driven agent workflows.</p>
+      <h3>Tasks/Tools</h3><p class="research-tools">Generative AI, Agentic AI, LLM, LangChain, Docker</p>
+      <div class="research-details"><h3><i class="fa-solid fa-list-check" aria-hidden="true"></i> Responsibilities <span class="research-count">3</span></h3><ul><li>Developed an AI-powered website generation platform using Django, Python, JavaScript, and Jekyll/Liquid to automate content creation, customization, preview, and GitHub Pages deployment, achieving approximately 50 ms preview build times in initial testing.</li><li>Designed an LLM-driven Agentic AI workflow integrating RAG, LangChain, document parsing, and tool orchestration to transform CVs, publications, and structured user data into personalized websites.</li><li>Implemented authentication, encrypted credentials, automated content validation, and GitHub publishing with 66 automated tests; developing Docker-based packaging and an installable application interface.</li></ul></div>
+    </div>
+  </details>
+<details class="research-card" id="research-project-10">
+    <summary class="research-project-toggle"><span class="research-project-title">MRI and Ultrasound-Guided 3D Image Visualization</span><span class="research-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 10/2026 – 11/2026</span><i class="fa-solid fa-chevron-down research-chevron" aria-hidden="true"></i></summary>
+    <div class="research-card-body">
+      <div class="research-meta"><div><span class="research-label"><i class="fa-solid fa-user-gear" aria-hidden="true"></i> Role</span><strong>—</strong></div><div><span class="research-label"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Funder</span><span>Independent Project</span></div></div>
+      <h3>Objectives</h3><p>Develop an automated CPU-based workflow to visualize MRI, ultrasound, anatomical meshes, and biopsy locations together in 3D.</p>
+      <h3>Tasks/Tools</h3><p class="research-tools">Python, DICOM, 3D Visualization, Medical Imaging</p>
+      <div class="research-details"><h3><i class="fa-solid fa-list-check" aria-hidden="true"></i> Responsibilities <span class="research-count">3</span></h3><ul><li>Developed an automated, CPU-based 3D visualization tool integrating MRI, ultrasound, anatomical structures, and biopsy-track information to reduce manual effort in image-guided clinical research without requiring GPU acceleration.</li><li>Integrated DICOM images, STL anatomical meshes, and spatial biopsy coordinates into a unified medical image visualization workflow.</li><li>Automated visualization of anatomical structures and biopsy locations to support spatial interpretation of multimodal medical imaging data.</li></ul></div>
+    </div>
+  </details>
+<details class="research-card" id="research-project-1">
     <summary class="research-project-toggle"><span class="research-project-title">AI-based Histopathology</span><span class="research-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 10/2024 – 10/2026</span><i class="fa-solid fa-chevron-down research-chevron" aria-hidden="true"></i></summary><div class="research-card-body">
     <div class="research-meta"><div><span class="research-label"><i class="fa-solid fa-user-gear" aria-hidden="true"></i> Role</span><strong>Post-doctoral Scholar</strong></div><div><span class="research-label"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Funder</span><span>National Institutes of Health (NIH), USA.</span></div></div>
     <h3>Objectives</h3><p>Develop end-to-end WSI and multimodal analysis workflows for histopathology.</p>
@@ -101,25 +119,7 @@ nav_order: 2
     <h3>Tasks/Tools</h3><p class="research-tools">Object Detection, Data Annotation, Model Evaluation</p>
     <div class="research-details"><h3><i class="fa-solid fa-list-check" aria-hidden="true"></i> Responsibilities <span class="research-count">4</span></h3><ul><li>Collected on-site imagery of accessible parking spaces to build a diverse training set.</li><li>Preprocessed and annotated images to label illegal-parking cases and object placement issues (e.g., stickers, badges).</li><li>Identified and benchmarked suitable deep learning architectures for automated detection, selecting the best-performing model.</li><li>Conducted iterative testing, error analysis, and model tuning to improve detection accuracy.</li></ul></div>
   </div></details>
-  <details class="research-card" id="research-project-9">
-    <summary class="research-project-toggle"><span class="research-project-title">Automated Website Development</span><span class="research-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 10/2026 – Present</span><i class="fa-solid fa-chevron-down research-chevron" aria-hidden="true"></i></summary>
-    <div class="research-card-body">
-      <div class="research-meta"><div><span class="research-label"><i class="fa-solid fa-user-gear" aria-hidden="true"></i> Role</span><strong>—</strong></div><div><span class="research-label"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Funder</span><span>Independent Project</span></div></div>
-      <h3>Objectives</h3><p>Automate the creation, customization, preview, and deployment of personalized websites using LLM-driven agent workflows.</p>
-      <h3>Tasks/Tools</h3><p class="research-tools">Generative AI, Agentic AI, LLM, LangChain, Docker</p>
-      <div class="research-details"><h3><i class="fa-solid fa-list-check" aria-hidden="true"></i> Responsibilities <span class="research-count">3</span></h3><ul><li>Developed an AI-powered website generation platform using Django, Python, JavaScript, and Jekyll/Liquid to automate content creation, customization, preview, and GitHub Pages deployment, achieving approximately 50 ms preview build times in initial testing.</li><li>Designed an LLM-driven Agentic AI workflow integrating RAG, LangChain, document parsing, and tool orchestration to transform CVs, publications, and structured user data into personalized websites.</li><li>Implemented authentication, encrypted credentials, automated content validation, and GitHub publishing with 66 automated tests; developing Docker-based packaging and an installable application interface.</li></ul></div>
-    </div>
-  </details>
-  <details class="research-card" id="research-project-10">
-    <summary class="research-project-toggle"><span class="research-project-title">MRI and Ultrasound-Guided 3D Image Visualization</span><span class="research-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 10/2026 – 11/2026</span><i class="fa-solid fa-chevron-down research-chevron" aria-hidden="true"></i></summary>
-    <div class="research-card-body">
-      <div class="research-meta"><div><span class="research-label"><i class="fa-solid fa-user-gear" aria-hidden="true"></i> Role</span><strong>—</strong></div><div><span class="research-label"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Funder</span><span>Independent Project</span></div></div>
-      <h3>Objectives</h3><p>Develop an automated CPU-based workflow to visualize MRI, ultrasound, anatomical meshes, and biopsy locations together in 3D.</p>
-      <h3>Tasks/Tools</h3><p class="research-tools">Python, DICOM, 3D Visualization, Medical Imaging</p>
-      <div class="research-details"><h3><i class="fa-solid fa-list-check" aria-hidden="true"></i> Responsibilities <span class="research-count">3</span></h3><ul><li>Developed an automated, CPU-based 3D visualization tool integrating MRI, ultrasound, anatomical structures, and biopsy-track information to reduce manual effort in image-guided clinical research without requiring GPU acceleration.</li><li>Integrated DICOM images, STL anatomical meshes, and spatial biopsy coordinates into a unified medical image visualization workflow.</li><li>Automated visualization of anatomical structures and biopsy locations to support spatial interpretation of multimodal medical imaging data.</li></ul></div>
-    </div>
-  </details>
-  <details class="research-card" id="research-project-11">
+<details class="research-card" id="research-project-11">
     <summary class="research-project-toggle"><span class="research-project-title">AI Computing Infrastructure &amp; GPU Systems</span><span class="research-date"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 01/2021 – 10/2026</span><i class="fa-solid fa-chevron-down research-chevron" aria-hidden="true"></i></summary>
     <div class="research-card-body">
       <div class="research-meta"><div><span class="research-label"><i class="fa-solid fa-user-gear" aria-hidden="true"></i> Role</span><strong>—</strong></div><div><span class="research-label"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Funder</span><span>Independent Project</span></div></div>

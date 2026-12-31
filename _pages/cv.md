@@ -39,6 +39,9 @@ toc: false
 
 /* Hide only the automatic duplicate page heading, preserving all content headings. */
 .post-header,.page-header{display:none!important}
+.cv-skill-list{list-style:none;padding-left:.3rem!important;margin:.4rem 0 1rem}
+.cv-skill-list li{position:relative;padding:.2rem 0 .2rem 1.2rem}
+.cv-skill-list li:before{content:"◇";position:absolute;left:0;color:var(--cv-accent);font-weight:700}
 </style>
 
 <div class="cv-profile">
@@ -74,7 +77,7 @@ toc: false
   <h2>Technical Skills</h2>
   {% for item in resume.sections.Skills %}
     <h3>{% if item.icon %}<i class="{{ item.icon }}" aria-hidden="true"></i> {% endif %}{{ item.name }}</h3>
-    <p>{{ item.keywords }}</p>
+    <ul class="cv-skill-list">{% assign skill_groups = item.keywords | split: '; ' %}{% for group in skill_groups %}<li>{{ group }}</li>{% endfor %}</ul>
   {% endfor %}
 
   <h2>Research Projects Worked</h2>

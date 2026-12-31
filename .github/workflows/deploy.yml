@@ -57,6 +57,11 @@ on:
       - "!README.md"
   workflow_dispatch:
 
+# Serialize deployments so parallel commits cannot overwrite each other's gh-pages push.
+concurrency:
+  group: website-gh-pages
+  cancel-in-progress: false
+
 permissions:
   contents: write
 

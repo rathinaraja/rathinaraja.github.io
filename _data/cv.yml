@@ -8,7 +8,7 @@ cv:
     - jrathinaraja@gmail.com
   location: Palo Alto, California 94306, USA
   image: ""
-  summary: "Data Scientist and AI Engineer specializing in computer vision, machine learning operations (MLOps), and end-to-end AI system development. Experienced in designing scalable machine learning and deep learning pipelines, with expertise in multimodal learning, generative AI, large-scale image analytics, and distributed computing. Research spans biomedical imaging, computational pathology, computer vision, and the optimization, evaluation, and deployment of AI models."
+  summary: "Applied AI/ML Researcher with 10+ years of experience developing end-to-end AI systems, specializing in generative AI, agentic AI, computer vision, and multimodal applications. Experienced in building LLM-based solutions and image analysis pipelines for classification, object detection, anomaly detection, and segmentation. Focused on ensuring data quality, developing robust and reproducible models, and delivering interpretable, actionable results that provide practical value to end users. Published peer-reviewed research at NeurIPS, MICCAI, CVPR, and leading journals."
 
   social_networks:
     - network: "Official"
@@ -161,34 +161,42 @@ cv:
         end_date: 2012-07
 
     Skills:
-      - name: Generative AI
-        icon: fa-solid fa-wand-magic-sparkles
-        keywords: "Attention Mechanisms, Transformers, LLMs, Multimodal Learning, RAG, LangChain, ChromaDB, LoRA Fine-tuning, Knowledge Distillation, Quantization, Self-supervised Learning, Pretraining, Fine-tuning"
+      - name: Programming & ML Frameworks
+        icon: fa-solid fa-code
+        keywords: "Languages: Python, Groovy Scripting, working knowledge of C and Java, LaTeX; Frameworks & Libraries: PyTorch, NumPy, Pandas, Scikit-learn, OpenCV, NLTK, Gensim"
+
+      - name: LLM Applications & Agentic AI
+        icon: fa-solid fa-robot
+        keywords: "Agent Frameworks: LangChain, LangGraph, Agent Orchestration, RAG, ChromaDB; Agent Integration: Prompt & Context Engineering, Tool Calling, MCP, API Integration; LLM Evaluation: Agent Evaluation, RAG Evaluation, LLM-as-a-Judge, vLLM"
 
       - name: Computer Vision
         icon: fa-solid fa-eye
-        keywords: "Image Classification, ViT, Multiple Instance Learning, U-Net, nnU-Net, SegFormer, SAM, SambaUNet, YOLO, DETR, MediaPipe, Gesture-to-Audio Mapping, QuPath, Roboflow, LabelImg"
+        keywords: "Classification & Detection: CNNs, ViTs, YOLO, Detection Transformer; Segmentation: U-Net, nnU-Net, SegFormer, SAM, SAMba-UNet, Roboflow, MediaPipe"
 
-      - name: MLOps & Data Engineering
-        icon: fa-solid fa-gears
-        keywords: "MLflow, Experiment Tracking, Model Versioning, vLLM, Streamlit, Docker, Slurm, Linux (Ubuntu), Hadoop, Apache Spark, Apache Kafka, MongoDB, Cassandra"
+      - name: Generative & Multimodal AI
+        icon: fa-solid fa-wand-magic-sparkles
+        keywords: "Architectures: Attention Mechanism, Transformers, LLMs, VLMs, GANs, Diffusion models; Foundation Models: BERT, GPT, Llama, Qwen, DINOv2, SAM2, CLIP; Model Adaptation: Pretraining, Fine-tuning, LoRA, Knowledge Distillation, Quantization; Learning Paradigms: Self-supervised and Contrastive, Pre-training, Fine-tuning"
 
-      - name: Cloud & DevOps
+      - name: MLOps & Infrastructure
+        icon: fa-solid fa-server
+        keywords: "Development Tools: VS Code, JupyterLab, Git, HuggingFace, MLflow, TensorBoard; Inference & Deployment: vLLM, ONNX, FastAPI, Streamlit, Docker; GPU Hardware: NVIDIA L40S, RTX PRO 6000 Blackwell, Tesla V100, Slurm, Ubuntu; HPC Platforms: Stanford Marlowe, Sherlock, Carina, NAS"
+
+      - name: Distributed Systems, Cloud & Data Engineering
         icon: fa-solid fa-cloud
-        keywords: "AWS, Google Cloud Platform (GCP), OpenStack, KVM, VirtualBox, Docker, GitHub Actions, Git"
+        keywords: "Distributed Computing: Hadoop MapReduce, Spark, Kafka, HBase, MongoDB, Cassandra; Cloud & Virtualization: AWS, GCP, OpenStack, KVM, VirtualBox"
 
-      - name: Programming & Frameworks
-        icon: fa-solid fa-code
-        keywords: "Python, Groovy; working knowledge of C and Java; PyTorch, TensorFlow"
+      - name: Computational Pathology
+        icon: fa-solid fa-microscope
+        keywords: "WSI/tile-level Classification, Segmentation, Multiple Instance Learning (MIL), QuPath; Pathology Models: Meditron, PathologyBERT, UNI, CONCH, CTransPath, Virchow, PLIP"
 
     Interests:
       - name: Research Interests
         icon: fa-solid fa-lightbulb
-        keywords: "Large Language Models (LLMs), Vision-Language Models (VLMs), Large-scale Image Analytics, Image Classification and Segmentation, Deep Learning Optimization"
+        keywords: "Image Classification & Segmentation, Object & Anomaly Detection, Deep Learning Optimization, Large Language Models (LLMs), Vision Language Models (VLMs), Foundation Models, Scalable ML Systems"
 
       - name: Research Domains
         icon: fa-solid fa-flask
-        keywords: "Computer Vision, Multimodal Learning, Biomedical AI and Medical Imaging, Multimodal and Generative AI, Cloud and Distributed Computing"
+        keywords: "Generative & Agentic AI, Computer Vision, Multimodal AI, Biomedical AI and Medical Imaging, Cloud and Distributed Computing"
 
     Selected Publications:
       - name: "MICCAI 2026"
@@ -210,6 +218,18 @@ cv:
         summary: "Member"
 
     Projects:
+      - name: Automated Website Development
+        start_date: 2026-10
+        end_date: Present
+
+      - name: MRI and Ultrasound-Guided 3D Image Visualization
+        start_date: 2026-10
+        end_date: 2026-11
+
+      - name: AI Computing Infrastructure & GPU Systems
+        start_date: 2021-01
+        end_date: 2026-10
+
       - name: AI-based Histopathology
         start_date: 2024-10
         end_date: 2026-10
@@ -258,14 +278,13 @@ cv:
 
     Professional Services:
       - name: Associate Editor
-        summary: "Journal of Biomedical and Health Informatics (JBHI), 2026 – present; IEEE Systems, Man, and Cybernetics (SMC), 2023 – present"
+        summary: "Frontiers in Artificial Intelligence (2026 - Present); Journal of Biomedical and Health Informatics (JBHI) (2026 - Present); IEEE Systems, Man, and Cybernetics (SMC) (2023 - Present)"
 
       - name: Co-organizer and Track Chair
-        summary: "RECCAP 2026, IIT Palakkad, India; North American Young Investigators Symposium on Mathematical Oncology 2026, Stanford University, USA"
+        summary: "The International Conference on Recent Advances in Electronics, Communication, Computing, Automation, and Power (RECCAP 2026), IIT Palakkad, India; North American Young Investigators Symposium on Mathematical Oncology 2026, Stanford University, California, USA"
 
       - name: Program Committee Member
-        summary: "International Conference on Soft Computing and its Engineering Applications (2021 – 2023); International Conference on Innovative Computing and Communications (2021)"
+        summary: "International Conference on Soft Computing and its Engineering Applications (2021 - 2023); International Conference on Innovative Computing and Communications (2021)"
 
       - name: Reviewer
-        summary: "ICLR, CVPR, NeurIPS, WACV, MICCAI (2026); JBHI (2025 – present); Neural Networks (2024 – present); Journal of Supercomputing (2023 – present); IEEE Transactions on Artificial Intelligence (2023 – present); Applied Intelligence (2023 – present); Engineering Applications of Artificial Intelligence (2023 – present); ECML-PKDD (2022); IEEE Access (2021 – present)"
-
+        summary: "ICLR, CVPR, NeurIPS, WACV, MICCAI (2026); Medical Image Analysis, Pattern Recognition, Computerized Medical Imaging and Graphics (2026 - Present); Nature Biomedical Engineering, Nature Medicine, Nature Communications Engineering, NEJM AI (2026 - Present); IEEE Transactions on Neural Networks and Learning Systems (2026 - Present); Journal of Biomedical and Health Informatics (JBHI) (2025 - Present); Neural Networks, IEEE Transactions in Artificial Intelligence, Applied Intelligence (2024 - Present); Journal of Supercomputing, Cluster Computing (2023 - Present); Engineering Applications of Artificial Intelligence (2023 - Present); ECML-PKDD (2022); IEEE Access (2021 - Present)"

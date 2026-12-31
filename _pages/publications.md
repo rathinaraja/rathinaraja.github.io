@@ -18,8 +18,9 @@ nav_order: 3
     <button type="button" class="publication-tab is-active" role="tab" id="pub-tab-all" aria-controls="pub-panel-all" aria-selected="true" data-publication-tab="all">All</button>
     <button type="button" class="publication-tab" role="tab" id="pub-tab-journal" aria-controls="pub-panel-journal" aria-selected="false" data-publication-tab="journal" tabindex="-1">Journals</button>
     <button type="button" class="publication-tab" role="tab" id="pub-tab-conference" aria-controls="pub-panel-conference" aria-selected="false" data-publication-tab="conference" tabindex="-1">Conferences</button>
-    <button type="button" class="publication-tab" role="tab" id="pub-tab-book" aria-controls="pub-panel-book" aria-selected="false" data-publication-tab="book" tabindex="-1">Books</button>
+    <button type="button" class="publication-tab" role="tab" id="pub-tab-preprint" aria-controls="pub-panel-preprint" aria-selected="false" data-publication-tab="preprint" tabindex="-1">Preprints</button>
     <button type="button" class="publication-tab" role="tab" id="pub-tab-patent" aria-controls="pub-panel-patent" aria-selected="false" data-publication-tab="patent" tabindex="-1">Patents</button>
+    <button type="button" class="publication-tab" role="tab" id="pub-tab-book" aria-controls="pub-panel-book" aria-selected="false" data-publication-tab="book" tabindex="-1">Books</button>
   </div>
 
   <div class="publication-panels">
@@ -38,9 +39,9 @@ nav_order: 3
         {% bibliography --query @*[type=conference] --prefix conferences- %}
       </div>
     </section>
-    <section class="publication-panel" id="pub-panel-book" role="tabpanel" aria-labelledby="pub-tab-book" data-publication-panel="book" hidden>
+    <section class="publication-panel" id="pub-panel-preprint" role="tabpanel" aria-labelledby="pub-tab-preprint" data-publication-panel="preprint" hidden>
       <div class="publications">
-        {% bibliography --query @*[type=book] --prefix books- %}
+        {% bibliography --query @*[type=preprint] --prefix preprints- %}
       </div>
     </section>
     <section class="publication-panel" id="pub-panel-patent" role="tabpanel" aria-labelledby="pub-tab-patent" data-publication-panel="patent" hidden>
@@ -48,6 +49,11 @@ nav_order: 3
         {% bibliography --query @*[type=patent] --prefix patents- %}
       </div>
       <p class="publication-empty" id="publication-patent-empty">No patents listed yet.</p>
+    </section>
+    <section class="publication-panel" id="pub-panel-book" role="tabpanel" aria-labelledby="pub-tab-book" data-publication-panel="book" hidden>
+      <div class="publications">
+        {% bibliography --query @*[type=book] --prefix books- %}
+      </div>
     </section>
   </div>
 </div>
@@ -77,7 +83,7 @@ nav_order: 3
   appearance: none; border: 1px solid transparent; background: transparent;
   color: var(--global-text-color, #263238); border-radius: 9px;
   font: inherit; font-size: .91rem; font-weight: 650;
-  padding: .56rem 1.05rem; min-width: 110px; cursor: pointer;
+  padding: .52rem .82rem; min-width: 0; flex: 1 1 auto; cursor: pointer;
   transition: background .15s ease, color .15s ease, box-shadow .15s ease;
 }
 .publication-tab:hover { background: rgba(100, 120, 180, .09); }

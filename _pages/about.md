@@ -27,11 +27,15 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I work at the intersection of machine learning, computer vision, multimodal learning, and healthcare, with a focus on biomedical and clinical AI. My research interests include large language models (LLMs), vision-language models (VLMs), foundation models, and trustworthy AI for clinical decision support.
+I am an AI/ML researcher with over 10 years of combined research and technical experience across machine learning, distributed computing, computer vision, and biomedical AI. I hold a Ph.D. in Information and have conducted postdoctoral research in South Korea and the United States, most recently at Stanford University School of Medicine. 
 
-My work focuses on building end-to-end AI pipelines, from data preparation and system design to model development, evaluation, deployment, and maintenance. I develop scalable deep learning and multimodal systems for whole-slide image preprocessing, multiple instance learning, classification, segmentation, survival prediction, and image-text modeling, and build Streamlit applications to support clinical and research use. A major part of my work involves improving data quality, model generalizability, and reliability for tumor diagnosis, subtyping, biomarker prediction, segmentation, and survival analysis. I also have experience with GPU infrastructure, large-scale datasets, and distributed computing.
+My work focuses on developing end-to-end AI systems, from data preparation and representation learning to model training, evaluation, and deployment. My expertise includes Generative AI, Agentic AI, Large Language Models (LLMs), Computer Vision, Multimodal AI, and Scalable ML Systems. I have developed applications involving retrieval-augmented generation (RAG), LLM-based tool orchestration, image classification, object detection, anomaly detection, segmentation, and predictive modeling.
 
-My research philosophy is simple: build reliable data, develop generalizable models, and deliver interpretable, reproducible, and practically useful AI systems.
+At Stanford, my research focused on computational pathology and cancer-related AI, including whole-slide image analysis, tissue classification, multimodal learning, and survival prediction. I have also worked on distributed computing, resource optimization, graph representation learning, environmental forecasting, and industrial defect detection. I am particularly interested in building AI systems that are reliable, computationally efficient, reproducible, and useful in practice. My work emphasizes data quality, careful model evaluation, interpretability, and translating research methods into working applications.
+
+My research has been published at NeurIPS, MICCAI, CVPR, and journals including ACM Computing Surveys, Expert Systems with Applications, IEEE Access, and Engineering Applications of Artificial Intelligence. My research philosophy is simple: build reliable data, develop generalizable models, and deliver interpretable, reproducible, and practically useful AI systems.
+
+I am open to research collaborations and opportunities involving applied AI/ML, agentic AI, intelligent software systems, and biomedical applications.
 
 <style>
 /* Profile portrait: comfortable desktop sizing and a phone-friendly stacked layout. */

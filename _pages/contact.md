@@ -18,6 +18,7 @@ toc: false
 .cv-profile-links{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.35rem;margin:.75rem 0 1.6rem;}
 .cv-profile-links a{display:flex;align-items:center;justify-content:flex-start;gap:.42rem;min-width:0;white-space:nowrap;text-decoration:none!important;font-size:.76rem;font-weight:600;line-height:1.25;padding:.37rem .44rem;border:1px solid var(--global-divider-color,#ddd);border-radius:9px;background:var(--global-card-bg-color,transparent);transition:border-color .18s,background .18s,transform .18s,box-shadow .18s;}
 .cv-profile-links a i{color:var(--cv-accent);font-size:.9rem;flex:0 0 1rem;text-align:center;}
+.cv-profile-links .cv-profile-logo{width:1rem;height:1rem;object-fit:contain;flex:0 0 1rem;vertical-align:middle;}
 .cv-profile-links a span{overflow:hidden;text-overflow:ellipsis;}
 .cv-profile-links a:hover,.cv-profile-links a:focus-visible{border-color:var(--cv-accent);background:rgba(100,120,180,.07);transform:translateY(-2px);box-shadow:0 3px 10px rgba(0,0,0,.07);}
 .cv-profile h2{margin:2.2rem 0 1rem;padding:0 0 .65rem;border-bottom:2px solid var(--global-divider-color,#ddd);font-size:1.5rem;font-weight:750;letter-spacing:-.02em;}
@@ -43,9 +44,8 @@ toc: false
 
 <div class="cv-profile">
   <h2>Contact Information</h2>
-  <p><strong>{{ resume.name }}</strong><br>{{ resume.label }}<br>{{ resume.organization }}<br>
-  {% for email in resume.emails %}<a href="mailto:{{ email }}">{{ email }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}<br>
-  <i class="fa-solid fa-location-dot" aria-hidden="true"></i> {{ resume.location }}</p>
+  <p><strong>{{ resume.name }}</strong><br>AI/ML Researcher<br>{{ resume.location }}<br>
+  {% for email in resume.emails %}<a href="mailto:{{ email }}">{{ email }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
 
   <div class="cv-profile-links" aria-label="Professional profiles">
     {% for profile in resume.profile_links %}
@@ -55,6 +55,7 @@ toc: false
         {% when 'Official' %}<i class="fa-solid fa-building-columns" aria-hidden="true"></i>
         {% when 'LinkedIn' %}<i class="fa-brands fa-linkedin" aria-hidden="true"></i>
         {% when 'GitHub' %}<i class="fa-brands fa-github" aria-hidden="true"></i>
+        {% when 'alphaXiv' %}<img class="cv-profile-logo" src="https://www.alphaxiv.org/favicon.ico" alt="" aria-hidden="true" loading="lazy">
         {% when 'Google Scholar' %}<i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
         {% when 'ResearchGate' %}<i class="fa-brands fa-researchgate" aria-hidden="true"></i>
         {% when 'OpenReview' %}<i class="fa-solid fa-file-pen" aria-hidden="true"></i>
@@ -64,7 +65,6 @@ toc: false
         {% when 'DBLP' %}<i class="fa-solid fa-database" aria-hidden="true"></i>
         {% when 'Semantic Scholar' %}<i class="fa-solid fa-brain" aria-hidden="true"></i>
         {% when 'SciProfiles' %}<i class="fa-solid fa-user-graduate" aria-hidden="true"></i>
-        {% when 'Academia.edu' %}<i class="fa-solid fa-landmark" aria-hidden="true"></i>
         {% endcase %} <span>{{ profile.name }}</span></a>
     {% endunless %}
     {% endfor %}

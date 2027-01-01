@@ -19,6 +19,8 @@ cv:
     - network: "GitHub"
       url: "https://github.com/rathinaraja"
       username: rathinaraja
+    - network: "alphaXiv"
+      url: "https://www.alphaxiv.org/@rathinaraja-jeyaraj"
     - network: "Google Scholar"
       url: "https://scholar.google.co.in/citations?hl=en&user=mJkw7uEAAAAJ&view_op=list_works&sortby=pubdate"
     - network: "ResearchGate"
@@ -37,8 +39,6 @@ cv:
       url: "https://www.semanticscholar.org/author/Rathinaraja-Jeyaraj/51043236"
     - network: "SciProfiles"
       url: "https://sciprofiles.com/profile/2886680"
-    - network: "Academia.edu"
-      url: "https://stanford.academia.edu/RathinarajaJeyaraj"
 
   # Explicit profile links for templates that do not recognize custom social networks.
   profile_links:
@@ -48,6 +48,8 @@ cv:
       url: "https://www.linkedin.com/in/rathinaraja-jeyaraj-14590a91/"
     - name: "GitHub"
       url: "https://github.com/rathinaraja"
+    - name: "alphaXiv"
+      url: "https://www.alphaxiv.org/@rathinaraja-jeyaraj"
     - name: "Google Scholar"
       url: "https://scholar.google.co.in/citations?hl=en&user=mJkw7uEAAAAJ&view_op=list_works&sortby=pubdate"
     - name: "ResearchGate"
@@ -66,8 +68,6 @@ cv:
       url: "https://www.semanticscholar.org/author/Rathinaraja-Jeyaraj/51043236"
     - name: "SciProfiles"
       url: "https://sciprofiles.com/profile/2886680"
-    - name: "Academia.edu"
-      url: "https://stanford.academia.edu/RathinarajaJeyaraj"
 
   address:
     city: Palo Alto
